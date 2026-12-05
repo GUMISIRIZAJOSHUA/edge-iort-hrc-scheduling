@@ -1,0 +1,26 @@
+{
+  "run_timestamp": "20261001_191651",
+  "run_label": "edge_native_ablation_full",
+  "pilot_mode": false,
+  "n_replications": 50,
+  "task_scales": [
+    8,
+    20,
+    50,
+    100
+  ],
+  "scenarios": [
+    "Baseline",
+    "30% packet loss",
+    "50% packet loss",
+    "15-s blackout",
+    "30-s blackout"
+  ],
+  "method_variants": [
+    "centralized_hard_uncertain",
+    "edge_full_hard_uncertain",
+    "edge_hard_point",
+    "edge_weighted_point",
+    "edge_weighted_uncertain"
+  ]
+}

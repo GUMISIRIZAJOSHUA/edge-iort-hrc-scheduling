@@ -1,0 +1,101 @@
+Scenario,K,Method_Variant,Trials,Safe_Schedule_Availability,CI_Low,CI_High
+Baseline,8,centralized_hard_uncertain,50,80.0,68.91256567099494,91.08743432900506
+Baseline,8,edge_full_hard_uncertain,50,80.0,68.91256567099494,91.08743432900506
+Baseline,8,edge_hard_point,50,80.0,68.91256567099494,91.08743432900506
+Baseline,8,edge_weighted_point,50,38.0,24.54577419544328,51.45422580455672
+Baseline,8,edge_weighted_uncertain,50,57.99999999999999,44.319256160573715,71.68074383942627
+Baseline,20,centralized_hard_uncertain,50,48.0,34.15179896159793,61.84820103840206
+Baseline,20,edge_full_hard_uncertain,50,48.0,34.15179896159793,61.84820103840206
+Baseline,20,edge_hard_point,50,48.0,34.15179896159793,61.84820103840206
+Baseline,20,edge_weighted_point,50,8.0,0.48013617144565535,15.519863828554344
+Baseline,20,edge_weighted_uncertain,50,10.0,1.6844242532462015,18.315575746753797
+Baseline,50,centralized_hard_uncertain,50,64.0,50.69507880519393,77.30492119480607
+Baseline,50,edge_full_hard_uncertain,50,64.0,50.69507880519393,77.30492119480607
+Baseline,50,edge_hard_point,50,64.0,50.69507880519393,77.30492119480607
+Baseline,50,edge_weighted_point,50,0.0,0.0,0.0
+Baseline,50,edge_weighted_uncertain,50,0.0,0.0,0.0
+Baseline,100,centralized_hard_uncertain,50,82.0,71.35086707755039,92.6491329224496
+Baseline,100,edge_full_hard_uncertain,50,82.0,71.35086707755039,92.6491329224496
+Baseline,100,edge_hard_point,50,82.0,71.35086707755039,92.6491329224496
+Baseline,100,edge_weighted_point,50,0.0,0.0,0.0
+Baseline,100,edge_weighted_uncertain,50,0.0,0.0,0.0
+30% packet loss,8,centralized_hard_uncertain,50,62.0,48.54577419544328,75.45422580455671
+30% packet loss,8,edge_full_hard_uncertain,50,78.0,66.51767828355258,89.48232171644742
+30% packet loss,8,edge_hard_point,50,78.0,66.51767828355258,89.48232171644742
+30% packet loss,8,edge_weighted_point,50,28.000000000000004,15.554385832752168,40.44561416724783
+30% packet loss,8,edge_weighted_uncertain,50,54.0,40.185128013622425,67.8148719863776
+30% packet loss,20,centralized_hard_uncertain,50,32.0,19.069940758063016,44.93005924193698
+30% packet loss,20,edge_full_hard_uncertain,50,46.0,32.185128013622425,59.81487198637758
+30% packet loss,20,edge_hard_point,50,46.0,32.185128013622425,59.81487198637758
+30% packet loss,20,edge_weighted_point,50,18.0,7.350867077550396,28.649132922449606
+30% packet loss,20,edge_weighted_uncertain,50,16.0,5.8381985848964755,26.161801415103525
+30% packet loss,50,centralized_hard_uncertain,50,44.0,30.240855840569147,57.75914415943085
+30% packet loss,50,edge_full_hard_uncertain,50,62.0,48.54577419544328,75.45422580455671
+30% packet loss,50,edge_hard_point,50,62.0,48.54577419544328,75.45422580455671
+30% packet loss,50,edge_weighted_point,50,0.0,0.0,0.0
+30% packet loss,50,edge_weighted_uncertain,50,0.0,0.0,0.0
+30% packet loss,100,centralized_hard_uncertain,50,57.99999999999999,44.319256160573715,71.68074383942627
+30% packet loss,100,edge_full_hard_uncertain,50,94.0,87.4172005954913,100.0
+30% packet loss,100,edge_hard_point,50,94.0,87.4172005954913,100.0
+30% packet loss,100,edge_weighted_point,50,0.0,0.0,0.0
+30% packet loss,100,edge_weighted_uncertain,50,0.0,0.0,0.0
+50% packet loss,8,centralized_hard_uncertain,50,48.0,34.15179896159793,61.84820103840206
+50% packet loss,8,edge_full_hard_uncertain,50,80.0,68.91256567099494,91.08743432900506
+50% packet loss,8,edge_hard_point,50,80.0,68.91256567099494,91.08743432900506
+50% packet loss,8,edge_weighted_point,50,36.0,22.695078805193923,49.30492119480607
+50% packet loss,8,edge_weighted_uncertain,50,52.0,38.15179896159794,65.84820103840207
+50% packet loss,20,centralized_hard_uncertain,50,22.0,10.51767828355258,33.482321716447416
+50% packet loss,20,edge_full_hard_uncertain,50,50.0,36.14070708874367,63.85929291125634
+50% packet loss,20,edge_hard_point,50,50.0,36.14070708874367,63.85929291125634
+50% packet loss,20,edge_weighted_point,50,26.0,13.841679063291675,38.15832093670832
+50% packet loss,20,edge_weighted_uncertain,50,2.0,0.0,5.880602015151773
+50% packet loss,50,centralized_hard_uncertain,50,34.0,20.869462768035728,47.130537231964276
+50% packet loss,50,edge_full_hard_uncertain,50,60.0,46.42072166866,73.57927833133999
+50% packet loss,50,edge_hard_point,50,60.0,46.42072166866,73.57927833133999
+50% packet loss,50,edge_weighted_point,50,0.0,0.0,0.0
+50% packet loss,50,edge_weighted_uncertain,50,0.0,0.0,0.0
+50% packet loss,100,centralized_hard_uncertain,50,40.0,26.420721668660008,53.57927833134
+50% packet loss,100,edge_full_hard_uncertain,50,88.0,78.99252577022837,97.00747422977163
+50% packet loss,100,edge_hard_point,50,88.0,78.99252577022837,97.00747422977163
+50% packet loss,100,edge_weighted_point,50,0.0,0.0,0.0
+50% packet loss,100,edge_weighted_uncertain,50,0.0,0.0,0.0
+15-s blackout,8,centralized_hard_uncertain,50,0.0,0.0,0.0
+15-s blackout,8,edge_full_hard_uncertain,50,66.0,52.869462768035724,79.13053723196428
+15-s blackout,8,edge_hard_point,50,66.0,52.869462768035724,79.13053723196428
+15-s blackout,8,edge_weighted_point,50,30.0,17.297748231120593,42.70225176887941
+15-s blackout,8,edge_weighted_uncertain,50,50.0,36.14070708874367,63.85929291125634
+15-s blackout,20,centralized_hard_uncertain,50,0.0,0.0,0.0
+15-s blackout,20,edge_full_hard_uncertain,50,44.0,30.240855840569147,57.75914415943085
+15-s blackout,20,edge_hard_point,50,44.0,30.240855840569147,57.75914415943085
+15-s blackout,20,edge_weighted_point,50,12.0,2.99252577022837,21.007474229771628
+15-s blackout,20,edge_weighted_uncertain,50,6.0,0.0,12.582799404508693
+15-s blackout,50,centralized_hard_uncertain,50,0.0,0.0,0.0
+15-s blackout,50,edge_full_hard_uncertain,50,76.0,64.16185960549547,87.83814039450453
+15-s blackout,50,edge_hard_point,50,76.0,64.16185960549547,87.83814039450453
+15-s blackout,50,edge_weighted_point,50,0.0,0.0,0.0
+15-s blackout,50,edge_weighted_uncertain,50,0.0,0.0,0.0
+15-s blackout,100,centralized_hard_uncertain,50,0.0,0.0,0.0
+15-s blackout,100,edge_full_hard_uncertain,50,74.0,61.84167906329168,86.15832093670832
+15-s blackout,100,edge_hard_point,50,74.0,61.84167906329168,86.15832093670832
+15-s blackout,100,edge_weighted_point,50,0.0,0.0,0.0
+15-s blackout,100,edge_weighted_uncertain,50,0.0,0.0,0.0
+30-s blackout,8,centralized_hard_uncertain,50,0.0,0.0,0.0
+30-s blackout,8,edge_full_hard_uncertain,50,80.0,68.91256567099494,91.08743432900506
+30-s blackout,8,edge_hard_point,50,80.0,68.91256567099494,91.08743432900506
+30-s blackout,8,edge_weighted_point,50,34.0,20.869462768035728,47.130537231964276
+30-s blackout,8,edge_weighted_uncertain,50,54.0,40.185128013622425,67.8148719863776
+30-s blackout,20,centralized_hard_uncertain,50,0.0,0.0,0.0
+30-s blackout,20,edge_full_hard_uncertain,50,42.0,28.319256160573726,55.68074383942627
+30-s blackout,20,edge_hard_point,50,42.0,28.319256160573726,55.68074383942627
+30-s blackout,20,edge_weighted_point,50,8.0,0.48013617144565535,15.519863828554344
+30-s blackout,20,edge_weighted_uncertain,50,6.0,0.0,12.582799404508693
+30-s blackout,50,centralized_hard_uncertain,50,0.0,0.0,0.0
+30-s blackout,50,edge_full_hard_uncertain,50,57.99999999999999,44.319256160573715,71.68074383942627
+30-s blackout,50,edge_hard_point,50,57.99999999999999,44.319256160573715,71.68074383942627
+30-s blackout,50,edge_weighted_point,50,0.0,0.0,0.0
+30-s blackout,50,edge_weighted_uncertain,50,0.0,0.0,0.0
+30-s blackout,100,centralized_hard_uncertain,50,0.0,0.0,0.0
+30-s blackout,100,edge_full_hard_uncertain,50,84.0,73.83819858489647,94.16180141510353
+30-s blackout,100,edge_hard_point,50,84.0,73.83819858489647,94.16180141510353
+30-s blackout,100,edge_weighted_point,50,0.0,0.0,0.0
+30-s blackout,100,edge_weighted_uncertain,50,0.0,0.0,0.0

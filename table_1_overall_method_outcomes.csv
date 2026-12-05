@@ -1,0 +1,6 @@
+Method_Variant,Trials,Safe_Schedule_Availability,Schedule_Produced,Strictly_Feasible,Fallback_Activated,Hard_Constraint_Violations,Total_Decision_Latency_ms
+centralized_hard_uncertain,1000,30.7,30.7,32.1,69.3,1.732,615.7734601042515
+edge_full_hard_uncertain,1000,67.80000000000001,67.80000000000001,70.1,32.2,0.585,551.5059645936562
+edge_hard_point,1000,67.80000000000001,67.80000000000001,69.8,32.2,0.611,553.4279633746568
+edge_weighted_point,1000,11.899999999999999,100.0,11.899999999999999,0.0,0.881,567.0078490975602
+edge_weighted_uncertain,1000,15.4,100.0,15.4,0.0,0.846,567.4781086983039

@@ -1,0 +1,7 @@
+FIGURE 1. Safe-schedule availability by network condition. Safe schedule is defined as a produced schedule that is strictly feasible. Points show the mean across 200 trials per method-scenario condition (four task scales × 50 replications); error bars are approximate 95% normal confidence intervals for binomial proportions.
+
+FIGURE 2. Safe-schedule availability by task scale and network condition. Each point summarizes 50 replications for a method, task-scale, and network-condition cell. Error bars are approximate 95% normal confidence intervals for binomial proportions.
+
+FIGURE 3. Paired effect estimates for the full edge method relative to centralized and hard-point edge comparators. Points are paired mean differences and horizontal intervals are approximate 95% normal confidence intervals. Safe-schedule effects are expressed in percentage points. All safe-schedule and violation comparisons use n=1,000 matched pairs. The full-edge versus centralized latency comparison uses n=433 matched non-missing pairs; all other latency comparisons use n=1,000 pairs.
+
+SUPPLEMENTARY FIGURE S1. Decision availability versus strict feasibility. The dashed identity line represents equal schedule-production and strict-feasibility rates. Points below the line indicate that some produced schedules are not strictly feasible.

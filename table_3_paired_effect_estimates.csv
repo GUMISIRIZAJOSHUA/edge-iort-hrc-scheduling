@@ -1,0 +1,7 @@
+Comparison,Outcome,Metric,Mean_Difference,CI_Low,CI_High,N_Paired
+Full edge minus centralized,Safe schedule availability (proportion),Safe_Schedule,37.1,34.104387702482676,40.09561229751733,1000
+Full edge minus centralized,Hard-constraint violations / trial,Hard_Constraint_Violations,-1.147,-1.2356439429076471,-1.058356057092353,1000
+Full edge minus centralized,Total decision latency (ms),Total_Decision_Latency_ms,-77.62604519549531,-82.74302353703342,-72.5090668539572,433
+Full edge minus hard-point,Safe schedule availability (proportion),Safe_Schedule,0.0,0.0,0.0,1000
+Full edge minus hard-point,Hard-constraint violations / trial,Hard_Constraint_Violations,-0.026,-0.054099150176484714,0.0020991501764847133,1000
+Full edge minus hard-point,Total decision latency (ms),Total_Decision_Latency_ms,-1.921998781000593,-3.5090766584113555,-0.3349209035898304,1000

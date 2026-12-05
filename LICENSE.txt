@@ -1,0 +1,19 @@
+Copyright (c) 2026 Josh
+
+This reproducibility package accompanies a manuscript under preparation or
+review. The package contains simulation source code, synthetic simulation
+inputs and outputs, derived data, documentation, and figures.
+
+No license is granted for redistribution, modification, or commercial use until
+the authors select and publish an explicit release license.
+
+Before public repository release, the authors intend to review institutional,
+coauthor, funder, and journal requirements and may apply separate licenses to
+software code and synthetic data. A common future option is an MIT License for
+software code and a Creative Commons Attribution 4.0 International (CC BY 4.0)
+license for synthetic data, derived tables, documentation, and figures.
+
+All worker-state, fatigue, ergonomic-risk, network, task, and scheduling values
+in this package are synthetic or simulation-derived. They are not
+human-participant data, clinical records, physical robot-control logs, or
+industrial-network traces.

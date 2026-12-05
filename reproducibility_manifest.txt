@@ -1,0 +1,71 @@
+==============================================================================
+COMPUTATIONAL REPRODUCIBILITY MANIFEST
+==============================================================================
+Execution timestamp: 2026-10-01T19:55:26.881359
+Root seed: 101
+Python executable: C:\Users\Josh\AppData\Local\Programs\Python\Python313\python.exe
+Python version: 3.13.7
+Operating system: Windows 11
+Processor: Intel64 Family 6 Model 78 Stepping 3, GenuineIntel
+Machine: AMD64
+NumPy version: 2.5.2
+Pandas version: 3.0.5
+Matplotlib version: 3.11.1
+Thread limits: OMP=1; OPENBLAS=1; MKL=1; NUMEXPR=1
+Configuration SHA256: 75080636546dd50442555f95b0a3fda3af77ea766172755e52054ac59218591b
+
+Configuration:
+{
+  "method_variants": {
+    "centralized_hard_uncertain": {
+      "architecture": "centralized",
+      "display_name": "Centralized DT-NCS",
+      "human_constraint_mode": "hard",
+      "state_mode": "upper"
+    },
+    "edge_full_hard_uncertain": {
+      "architecture": "edge",
+      "display_name": "Proposed edge-native IoRT",
+      "human_constraint_mode": "hard",
+      "state_mode": "upper"
+    },
+    "edge_hard_point": {
+      "architecture": "edge",
+      "display_name": "Edge hard-point",
+      "human_constraint_mode": "hard",
+      "state_mode": "point"
+    },
+    "edge_weighted_point": {
+      "architecture": "edge",
+      "display_name": "Edge weighted-point",
+      "human_constraint_mode": "weighted",
+      "state_mode": "point"
+    },
+    "edge_weighted_uncertain": {
+      "architecture": "edge",
+      "display_name": "Edge weighted-uncertain",
+      "human_constraint_mode": "weighted",
+      "state_mode": "upper"
+    }
+  },
+  "pilot_mode": false,
+  "pilot_replications": 5,
+  "pilot_scenarios": [
+    "Baseline",
+    "30% packet loss",
+    "15-s blackout"
+  ],
+  "pilot_task_scales": [
+    8
+  ],
+  "root_seed": 101,
+  "run_stamp": "20261001_191651"
+}
+
+Source SHA256: d7991b4d792bad4d756bc73d698505788421aea01a8f639fc6331f400a189949
+
+Generated file hashes:
+ablation_pilot_summary.csv: 86ecba64fafc5b8da16f267de8ae7df0984aa7c20c9edb739cd925369203989d
+event_level_results.csv: fe70ef34ea190857a32d544869bf27e61b48ce9017767b85a05e1ba0fd21efff
+run_metadata.json: 8fd76f02b76fec4bfa5696f99b18813caee18753d607b1367ca2d7ed3e31d9bd
+trial_level_results.csv: 56553f9adab008289d808ca69a6c3f67a9ddcc6c7a8e064a81df7a24a1f91ddf

@@ -1,0 +1,109 @@
+{
+  "root_seed": 101,
+  "replications": 50,
+  "task_scales": [
+    8,
+    20,
+    50,
+    100
+  ],
+  "thresholds": {
+    "fatigue_warning": 0.48,
+    "fatigue_critical": 0.58,
+    "ergonomic_warning": 2.6,
+    "ergonomic_critical": 3.2,
+    "quality_min": 0.55,
+    "state_age_max_ms": 250.0,
+    "proximity_min": 0.25
+  },
+  "ga_by_scale": {
+    "8": {
+      "population_size": 50,
+      "crossover_rate": 0.85,
+      "mutation_rate": 0.12,
+      "elitism_count": 2,
+      "tournament_size": 3,
+      "max_generations": 15,
+      "no_improvement_limit": 20,
+      "time_budget_ms": 150.0
+    },
+    "20": {
+      "population_size": 50,
+      "crossover_rate": 0.85,
+      "mutation_rate": 0.12,
+      "elitism_count": 2,
+      "tournament_size": 3,
+      "max_generations": 32,
+      "no_improvement_limit": 20,
+      "time_budget_ms": 300.0
+    },
+    "50": {
+      "population_size": 50,
+      "crossover_rate": 0.85,
+      "mutation_rate": 0.12,
+      "elitism_count": 2,
+      "tournament_size": 3,
+      "max_generations": 65,
+      "no_improvement_limit": 20,
+      "time_budget_ms": 600.0
+    },
+    "100": {
+      "population_size": 50,
+      "crossover_rate": 0.85,
+      "mutation_rate": 0.12,
+      "elitism_count": 2,
+      "tournament_size": 3,
+      "max_generations": 120,
+      "no_improvement_limit": 20,
+      "time_budget_ms": 1000.0
+    }
+  },
+  "network_scenarios": [
+    {
+      "name": "Baseline",
+      "packet_loss": 0.0,
+      "jitter_ms": 0.0,
+      "baseline_delay_ms": 45.0,
+      "blackout_start_s": null,
+      "blackout_duration_s": 0.0
+    },
+    {
+      "name": "30% packet loss",
+      "packet_loss": 0.3,
+      "jitter_ms": 100.0,
+      "baseline_delay_ms": 45.0,
+      "blackout_start_s": null,
+      "blackout_duration_s": 0.0
+    },
+    {
+      "name": "50% packet loss",
+      "packet_loss": 0.5,
+      "jitter_ms": 250.0,
+      "baseline_delay_ms": 45.0,
+      "blackout_start_s": null,
+      "blackout_duration_s": 0.0
+    },
+    {
+      "name": "15-s blackout",
+      "packet_loss": 1.0,
+      "jitter_ms": 0.0,
+      "baseline_delay_ms": 45.0,
+      "blackout_start_s": 30.0,
+      "blackout_duration_s": 15.0
+    },
+    {
+      "name": "30-s blackout",
+      "packet_loss": 1.0,
+      "jitter_ms": 0.0,
+      "baseline_delay_ms": 45.0,
+      "blackout_start_s": 30.0,
+      "blackout_duration_s": 30.0
+    }
+  ],
+  "thread_limits": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  }
+}
