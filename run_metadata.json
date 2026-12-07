@@ -1,6 +1,6 @@
 {
-  "run_timestamp": "20261001_191651",
-  "run_label": "edge_native_ablation_full",
+  "run_timestamp": "20261207_200055",
+  "run_label": "edge_native_ablation_full_scale1",
   "pilot_mode": false,
   "n_replications": 50,
   "task_scales": [
@@ -17,10 +17,8 @@
     "30-s blackout"
   ],
   "method_variants": [
-    "centralized_hard_uncertain",
-    "edge_full_hard_uncertain",
-    "edge_hard_point",
     "edge_weighted_point",
     "edge_weighted_uncertain"
-  ]
+  ],
+  "threshold_scale": 1.0
 }

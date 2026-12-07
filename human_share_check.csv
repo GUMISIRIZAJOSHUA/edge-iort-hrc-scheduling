@@ -1,0 +1,41 @@
+Variant,Scenario,K,n_agents,n_humans,robots,trials_with_schedule,human_task_share,max_human_tasks,observed_fallback,fallback_if_robot_only
+edge_weighted_point,15-s blackout,8,4,2,2,50,0.13,4,0.0,0.2786104210161666
+edge_weighted_point,15-s blackout,20,4,2,2,50,0.23,12,0.0,0.5579975661205926
+edge_weighted_point,15-s blackout,50,6,3,3,50,0.4832000000000001,31,0.0,0.3307573538670161
+edge_weighted_point,15-s blackout,100,8,4,4,50,0.5064,62,0.0,0.1479653949292251
+edge_weighted_point,30% packet loss,8,4,2,2,50,0.1525,4,0.0,0.2786104210161666
+edge_weighted_point,30% packet loss,20,4,2,2,50,0.23600000000000002,14,0.0,0.5579975661205926
+edge_weighted_point,30% packet loss,50,6,3,3,50,0.49079999999999996,32,0.0,0.3307573538670161
+edge_weighted_point,30% packet loss,100,8,4,4,50,0.4936,64,0.0,0.1479653949292251
+edge_weighted_point,30-s blackout,8,4,2,2,50,0.15,4,0.0,0.2786104210161666
+edge_weighted_point,30-s blackout,20,4,2,2,50,0.31999999999999995,15,0.0,0.5579975661205926
+edge_weighted_point,30-s blackout,50,6,3,3,50,0.4928,33,0.0,0.3307573538670161
+edge_weighted_point,30-s blackout,100,8,4,4,50,0.4984000000000001,62,0.0,0.1479653949292251
+edge_weighted_point,50% packet loss,8,4,2,2,50,0.145,7,0.0,0.2786104210161666
+edge_weighted_point,50% packet loss,20,4,2,2,50,0.223,13,0.0,0.5579975661205926
+edge_weighted_point,50% packet loss,50,6,3,3,50,0.4931999999999999,30,0.0,0.3307573538670161
+edge_weighted_point,50% packet loss,100,8,4,4,50,0.5,64,0.0,0.1479653949292251
+edge_weighted_point,Baseline,8,4,2,2,50,0.1425,4,0.0,0.2786104210161666
+edge_weighted_point,Baseline,20,4,2,2,50,0.266,14,0.0,0.5579975661205926
+edge_weighted_point,Baseline,50,6,3,3,50,0.49920000000000003,33,0.0,0.3307573538670161
+edge_weighted_point,Baseline,100,8,4,4,50,0.48619999999999997,59,0.0,0.1479653949292251
+edge_weighted_uncertain,15-s blackout,8,4,2,2,50,0.0925,7,0.0,0.2786104210161666
+edge_weighted_uncertain,15-s blackout,20,4,2,2,50,0.4,14,0.0,0.5579975661205926
+edge_weighted_uncertain,15-s blackout,50,6,3,3,50,0.5124,39,0.0,0.3307573538670161
+edge_weighted_uncertain,15-s blackout,100,8,4,4,50,0.4982,59,0.0,0.1479653949292251
+edge_weighted_uncertain,30% packet loss,8,4,2,2,50,0.075,4,0.0,0.2786104210161666
+edge_weighted_uncertain,30% packet loss,20,4,2,2,50,0.343,15,0.0,0.5579975661205926
+edge_weighted_uncertain,30% packet loss,50,6,3,3,50,0.5052,34,0.0,0.3307573538670161
+edge_weighted_uncertain,30% packet loss,100,8,4,4,50,0.5037999999999999,61,0.0,0.1479653949292251
+edge_weighted_uncertain,30-s blackout,8,4,2,2,50,0.0825,4,0.0,0.2786104210161666
+edge_weighted_uncertain,30-s blackout,20,4,2,2,50,0.395,14,0.0,0.5579975661205926
+edge_weighted_uncertain,30-s blackout,50,6,3,3,50,0.4952,32,0.0,0.3307573538670161
+edge_weighted_uncertain,30-s blackout,100,8,4,4,50,0.5035999999999999,66,0.0,0.1479653949292251
+edge_weighted_uncertain,50% packet loss,8,4,2,2,50,0.1025,5,0.0,0.2786104210161666
+edge_weighted_uncertain,50% packet loss,20,4,2,2,50,0.39,14,0.0,0.5579975661205926
+edge_weighted_uncertain,50% packet loss,50,6,3,3,50,0.5072,31,0.0,0.3307573538670161
+edge_weighted_uncertain,50% packet loss,100,8,4,4,50,0.5022,59,0.0,0.1479653949292251
+edge_weighted_uncertain,Baseline,8,4,2,2,50,0.0775,4,0.0,0.2786104210161666
+edge_weighted_uncertain,Baseline,20,4,2,2,50,0.4,16,0.0,0.5579975661205926
+edge_weighted_uncertain,Baseline,50,6,3,3,50,0.5232000000000001,33,0.0,0.3307573538670161
+edge_weighted_uncertain,Baseline,100,8,4,4,50,0.502,60,0.0,0.1479653949292251

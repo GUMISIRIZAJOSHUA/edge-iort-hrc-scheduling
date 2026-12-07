@@ -1,0 +1,17 @@
+Variant,Scenario,K,n,fallback,fallback_and_structural,fallback_no_structural,structural_no_fallback,central_path_unavailable
+centralized_hard_uncertain,Bernoulli 30% (history),8,50,19,15,4,0,4
+centralized_hard_uncertain,Bernoulli 30% (history),20,50,31,29,2,0,2
+centralized_hard_uncertain,Bernoulli 30% (history),50,50,18,17,1,0,3
+centralized_hard_uncertain,Bernoulli 30% (history),100,50,9,7,2,0,2
+centralized_hard_uncertain,Bursty 30% (history),8,50,18,15,3,0,7
+centralized_hard_uncertain,Bursty 30% (history),20,50,34,29,5,0,9
+centralized_hard_uncertain,Bursty 30% (history),50,50,23,17,6,0,8
+centralized_hard_uncertain,Bursty 30% (history),100,50,11,7,4,0,5
+edge_full_hard_uncertain,Bernoulli 30% (history),8,50,15,15,0,0,0
+edge_full_hard_uncertain,Bernoulli 30% (history),20,50,29,29,0,0,0
+edge_full_hard_uncertain,Bernoulli 30% (history),50,50,17,17,0,0,0
+edge_full_hard_uncertain,Bernoulli 30% (history),100,50,7,7,0,0,0
+edge_full_hard_uncertain,Bursty 30% (history),8,50,15,15,0,0,0
+edge_full_hard_uncertain,Bursty 30% (history),20,50,29,29,0,0,0
+edge_full_hard_uncertain,Bursty 30% (history),50,50,17,17,0,0,0
+edge_full_hard_uncertain,Bursty 30% (history),100,50,7,7,0,0,0

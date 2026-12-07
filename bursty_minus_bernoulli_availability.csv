@@ -1,0 +1,11 @@
+Variant,K,bernoulli,bursty,n,diff_pp,ci_lo,ci_hi,a_only,b_only,mcnemar_p
+centralized_hard_uncertain,8,62.0,64.0,50,2.0,-8.461663347670864,12.461663347670864,4,3,1.0
+centralized_hard_uncertain,20,38.0,32.0,50,-6.0,-16.341063775066857,4.341063775066855,2,5,0.453125
+centralized_hard_uncertain,50,64.0,54.0,50,-10.0,-18.4,-1.6,0,5,0.0625
+centralized_hard_uncertain,100,82.0,78.0,50,-4.0,-13.63460429908774,5.634604299087742,2,4,0.6875
+centralized_hard_uncertain,All,61.5,56.99999999999999,200,-4.5,-9.372344064556309,0.3723440645563091,8,17,0.10775214433670044
+edge_full_hard_uncertain,8,70.0,70.0,50,0.0,0.0,0.0,0,0,1.0
+edge_full_hard_uncertain,20,42.0,42.0,50,0.0,0.0,0.0,0,0,1.0
+edge_full_hard_uncertain,50,66.0,66.0,50,0.0,0.0,0.0,0,0,1.0
+edge_full_hard_uncertain,100,86.0,86.0,50,0.0,0.0,0.0,0,0,1.0
+edge_full_hard_uncertain,All,66.0,66.0,200,0.0,0.0,0.0,0,0,1.0

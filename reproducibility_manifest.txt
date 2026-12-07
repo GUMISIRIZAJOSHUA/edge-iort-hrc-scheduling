@@ -1,7 +1,7 @@
 ==============================================================================
 COMPUTATIONAL REPRODUCIBILITY MANIFEST
 ==============================================================================
-Execution timestamp: 2026-10-01T19:55:26.881359
+Execution timestamp: 2026-12-07T20:18:46.567265
 Root seed: 101
 Python executable: C:\Users\Josh\AppData\Local\Programs\Python\Python313\python.exe
 Python version: 3.13.7
@@ -12,29 +12,11 @@ NumPy version: 2.5.2
 Pandas version: 3.0.5
 Matplotlib version: 3.11.1
 Thread limits: OMP=1; OPENBLAS=1; MKL=1; NUMEXPR=1
-Configuration SHA256: 75080636546dd50442555f95b0a3fda3af77ea766172755e52054ac59218591b
+Configuration SHA256: cdd774cae310f7952ba297e9e1c56287ed423ddb0077e2963d5db62565dfd228
 
 Configuration:
 {
   "method_variants": {
-    "centralized_hard_uncertain": {
-      "architecture": "centralized",
-      "display_name": "Centralized DT-NCS",
-      "human_constraint_mode": "hard",
-      "state_mode": "upper"
-    },
-    "edge_full_hard_uncertain": {
-      "architecture": "edge",
-      "display_name": "Proposed edge-native IoRT",
-      "human_constraint_mode": "hard",
-      "state_mode": "upper"
-    },
-    "edge_hard_point": {
-      "architecture": "edge",
-      "display_name": "Edge hard-point",
-      "human_constraint_mode": "hard",
-      "state_mode": "point"
-    },
     "edge_weighted_point": {
       "architecture": "edge",
       "display_name": "Edge weighted-point",
@@ -59,13 +41,13 @@ Configuration:
     8
   ],
   "root_seed": 101,
-  "run_stamp": "20261001_191651"
+  "run_stamp": "20261207_200055"
 }
 
-Source SHA256: d7991b4d792bad4d756bc73d698505788421aea01a8f639fc6331f400a189949
+Source SHA256: 7947918d5d685cc1d087c4623bb5b9df88f720adaf1a76275ab1f96eeadc6746
 
 Generated file hashes:
-ablation_pilot_summary.csv: 86ecba64fafc5b8da16f267de8ae7df0984aa7c20c9edb739cd925369203989d
-event_level_results.csv: fe70ef34ea190857a32d544869bf27e61b48ce9017767b85a05e1ba0fd21efff
-run_metadata.json: 8fd76f02b76fec4bfa5696f99b18813caee18753d607b1367ca2d7ed3e31d9bd
-trial_level_results.csv: 56553f9adab008289d808ca69a6c3f67a9ddcc6c7a8e064a81df7a24a1f91ddf
+ablation_pilot_summary.csv: 818b30dfc87979ddd2cddec47275a70edcc3d2687f160b5a85edb2ac3b9db27e
+event_level_results.csv: b946c5f30f073aa24ffcca8db42b91aec58dd1bf3321a518b83403465f70a024
+run_metadata.json: 9485f8da56eb29e63778c1290c5c0f863fb5ad9d9f8740d2dfa7a487bb8a6f39
+trial_level_results.csv: 06090902e864f2182d0258b3faf00414c4f8359a17790ff6b5590cec46b32bab
